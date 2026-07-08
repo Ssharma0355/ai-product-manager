@@ -1,22 +1,14 @@
-import React, { useContext } from 'react'
-import { Link } from 'react-router-dom'
-import UserLog from '../context/UserLog'
-
+import React, { useContext } from "react";
+import { Link } from "react-router-dom";
 function Navbar() {
-    const isLoggedIn = useContext(UserLog)
   return (
-    <main>
-        {isLoggedIn?
         <nav>
-            <Link to={"/"}>Home</Link>
+          <Link to={"/"}>Home</Link>
           <Link to={"/about"}>About</Link>
-        </nav>:<p>Please login</p>  }
-         
-      
-
-      
-    </main>
-  )
+          <Link to={"/login"}>login</Link>
+          <Link to={"/register"}>Register</Link>
+        </nav>
+  );
 }
 
-export default Navbar
+export default Navbar;
